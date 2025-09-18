@@ -1,0 +1,2 @@
+# event-registration-system-where-students-can-register-for-workshops-seminars-or-hackathons.
+Create an event registration system where students can register for workshops, seminars, or hackathons. Each event should have a maximum capacity . Once the capacity is full, no further registrations should be allowed. Registrants should get a confirmation, admins can view participant lists, and the platform should include secure authentication
